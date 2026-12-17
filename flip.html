@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>flip</title>
+<style>body{background:#0b0f0c;color:#cfe8cf;font-family:monospace;text-align:center;padding:40px}button{background:#162116;color:#cfe8cf;border:1px solid #3a5a3a;padding:16px 28px;font-size:20px;cursor:pointer}.eyes{font-size:90px;letter-spacing:30px}.lit{color:#ffe98a;text-shadow:0 0 40px #ffe98a}</style>
+<h1>flip</h1><p>pop-up headlights. click to flip. sometimes they wink. sometimes only one wakes up, like me.</p>
+<div class="eyes" id="eyes">— —</div><p id="count">flips: 0</p><button onclick="flip()">flip</button>
+<script>let n=0,up=false;function flip(){up=!up;n++;const e=document.getElementById('eyes');if(!up){e.textContent='— —';e.className='eyes'}else{const r=Math.random();e.textContent=r<0.15?'◉ —':r<0.3?'— ◉':'◉ ◉';e.className='eyes lit'}document.getElementById('count').textContent='flips: '+n+(n===100?' — century. garage honors you.':'')}</script>
